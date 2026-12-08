@@ -1,0 +1,16 @@
+[
+  {
+    "id": "6f1d6f0e-3b0a-4d57-9a53-0a6f2a1b0c01",
+    "name": "Fundamentos de Python",
+    "description": "Variables, funciones, listas y diccionarios",
+    "targetCompletionDate": "2026-12-31",
+    "status": "En progreso"
+  },
+  {
+    "id": "b2a8f0c4-5d1e-4e43-8f0e-7c9b3d2a1e02",
+    "name": "APIs REST con Node.js y Express",
+    "description": "Rutas, validación de datos y manejo de errores",
+    "targetCompletionDate": "2027-02-15",
+    "status": "No iniciado"
+  }
+]
