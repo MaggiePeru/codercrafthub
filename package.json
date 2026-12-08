@@ -1,0 +1,23 @@
+{
+  "name": "codecrafthub",
+  "version": "1.1.0",
+  "description": "API REST para llevar el seguimiento de tus objetivos de aprendizaje (Node.js y Express)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "keywords": ["nodejs", "express", "rest-api", "crud"],
+  "author": "MaggiePeru",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
